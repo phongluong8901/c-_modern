@@ -1,0 +1,2 @@
+File opened and written by constructor.
+This is some additional data written to the file.
