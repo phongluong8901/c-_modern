@@ -3,7 +3,8 @@
 
 #include <iostream>
 
-int main() {
+int main()
+{
     // Access static members without creating any objects
     std::cout << "Next Book ID will be: " << LibraryBook::getNextAvailableId() << std::endl;
 
@@ -18,11 +19,12 @@ int main() {
     b3.printDetails();
 
     // Access static function again after object creation
-    std::cout << "Next Book ID will be: " << LibraryBook::getNextAvailableId() 
-        << std::endl;
+    std::cout << "Next Book ID will be: " << LibraryBook::getNextAvailableId()
+              << std::endl;
 
     // Access inline static members (C++17 feature)
-    std::cout << std::endl << "** Inline Static Demo **" << std::endl;
+    std::cout << std::endl
+              << "** Inline Static Demo **" << std::endl;
     Config::showConfig();
 
     // Change inline static values
@@ -35,3 +37,16 @@ int main() {
     return 0;
 }
 
+// Next Book ID will be: 1000
+// Book ID: 1000, Title: C++ Programming
+// Book ID: 1001, Title: Data Structures
+// Book ID: 1002, Title: Algorithms
+// Next Book ID will be: 1003
+
+// ** Inline Static Demo **
+// Library Name: Central Library
+// Max Borrow Days: 14
+
+// Updated Configuration:
+// Library Name: City Digital Library
+// Max Borrow Days: 21
